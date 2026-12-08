@@ -1,0 +1,3 @@
+Akira frames: 8 poses extracted from generated concept sprite sheet.
+Yuki frames: provisional hue-shifted variant; replace with original blue-haired character art.
+Gameplay reference: generated visual concept only, not used as in-game HUD/background.
